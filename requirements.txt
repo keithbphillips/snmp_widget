@@ -1,0 +1,5 @@
+pystray==0.19.4
+pillow==10.0.0
+pysnmp-mibs==0.1.6
+plyer>=2.1.0
+win10toast>=0.9

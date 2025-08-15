@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2025-08-14 19:37:58",
+    "from_status": "WAN0 LIKELY ACTIVE - More traffic (1005MB vs 765MB)",
+    "to_status": "WAN0 LIKELY ACTIVE - More traffic (1006MB vs 765MB)",
+    "from_wan": "WAN0",
+    "to_wan": "WAN0",
+    "description": "Status change: WAN0 \u2192 WAN0"
+  },
+  {
+    "timestamp": "2025-08-14 19:38:29",
+    "from_status": "WAN0 LIKELY ACTIVE - More traffic (1006MB vs 765MB)",
+    "to_status": "WAN0 LIKELY ACTIVE - More traffic (1007MB vs 765MB)",
+    "from_wan": "WAN0",
+    "to_wan": "WAN0",
+    "description": "Status change: WAN0 \u2192 WAN0"
+  },
+  {
+    "timestamp": "2025-08-14 19:38:59",
+    "from_status": "WAN0 LIKELY ACTIVE - More traffic (1007MB vs 765MB)",
+    "to_status": "WAN0 LIKELY ACTIVE - More traffic (1008MB vs 765MB)",
+    "from_wan": "WAN0",
+    "to_wan": "WAN0",
+    "description": "Status change: WAN0 \u2192 WAN0"
+  },
+  {
+    "timestamp": "2025-08-14 19:39:30",
+    "from_status": "WAN0 LIKELY ACTIVE - More traffic (1008MB vs 765MB)",
+    "to_status": "WAN1 ACTIVE - Only interface up",
+    "from_wan": "WAN0",
+    "to_wan": "WAN1",
+    "description": "Switched from Primary to Secondary"
+  },
+  {
+    "timestamp": "2025-08-14 19:50:44",
+    "from_status": "WAN1 ACTIVE - Only interface up",
+    "to_status": "WAN0 LIKELY ACTIVE - More traffic (1008MB vs 773MB)",
+    "from_wan": "WAN1",
+    "to_wan": "WAN0",
+    "description": "Switched from Secondary to Primary"
+  }
+]
